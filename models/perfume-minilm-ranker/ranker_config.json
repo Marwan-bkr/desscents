@@ -1,0 +1,22 @@
+{
+  "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+  "max_seq_length": 256,
+  "embedding_dimension": 384,
+  "normalized_embeddings": true,
+  "similarity": "cosine",
+  "aggregation": "maximum similarity per title",
+  "encoder_directory": "encoder",
+  "catalog_embeddings_file": "catalog_embeddings.npy",
+  "catalog_file": "catalog.json",
+  "catalog_rows": 256,
+  "unique_titles": 254,
+  "validation_metrics": {
+    "query_count": 2,
+    "evaluated_title_classes": 2,
+    "hit_at_1": 0.5,
+    "hit_at_3": 0.5,
+    "hit_at_5": 0.5,
+    "mean_reciprocal_rank": 0.5032051282051282
+  },
+  "warning": "Validation uses only repeated catalog titles and does not measure user preference or recommendation quality."
+}

@@ -1,0 +1,11 @@
+{
+  "base_model": "google/gemma-3-1b-it",
+  "number_of_labels": 254,
+  "hidden_size": 1152,
+  "max_length": 256,
+  "pooling": "attention-mask mean pooling",
+  "labels_file": "labels.json",
+  "adapter_directory": "adapter",
+  "tokenizer_directory": "tokenizer",
+  "classifier_head": "classifier_head.pt"
+}

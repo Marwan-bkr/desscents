@@ -1,0 +1,34 @@
+{
+  "split_method": "per-title holdout; singleton-title rows remain in training",
+  "training_rows": 254,
+  "validation_rows": 2,
+  "validation_title_classes": 2,
+  "catalog_title_classes": 254,
+  "top_k": 5,
+  "metrics": {
+    "accuracy": 0.5,
+    "top_5_accuracy": 0.5,
+    "macro_precision": 0.5,
+    "macro_recall": 0.5,
+    "macro_f1": 0.5,
+    "weighted_precision": 0.5,
+    "weighted_recall": 0.5,
+    "weighted_f1": 0.5
+  },
+  "per_class": [
+    {
+      "title": "Burberry Her Burberry",
+      "support": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "title": "The One Dolce&Gabbana",
+      "support": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  ]
+}
